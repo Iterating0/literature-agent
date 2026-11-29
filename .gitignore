@@ -1,4 +1,4 @@
-# Track only the agent definition and examples.
+# Track the agent definition, template and published examples.
 /*
 !/.gitignore
 !/README.md
@@ -6,6 +6,7 @@
 /history literature agent/*
 !/history literature agent/AGENTS.md
 !/history literature agent/history.md
+!/模板/
 !/示例/
 /示例/history haldane/
 

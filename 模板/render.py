@@ -3,6 +3,7 @@ import argparse
 import base64
 from collections import defaultdict
 from html import escape
+from html.parser import HTMLParser
 import json
 import mimetypes
 import os
@@ -18,14 +19,22 @@ def h(value):
 
 
 class Report:
-    def __init__(self, data, source, dest):
+    def __init__(self, data, source, dest, single_file=False, assets=None):
         self.data = data
         self.source = source
         self.dest = dest
+        self.single_file = single_file
+        self.assets = assets
+        self.pdfs = {}
         self.papers = data["library"]["papers"]
         self.ids = [p["id"] for p in self.papers]
         if any(type(n) is not int or n < 1 for n in self.ids) or len(set(self.ids)) != len(self.ids):
             raise ValueError("论文编号须为唯一正整数")
+
+    def encoded_file(self, path):
+        if self.assets is not None:
+            return self.assets[path]
+        return base64.b64encode((self.source / path).read_bytes()).decode("ascii")
 
     def href(self, path):
         parsed = urlsplit(path)
@@ -33,6 +42,12 @@ class Report:
             return h(path)
         if parsed.scheme or parsed.netloc or not path:
             raise ValueError(f"来源地址无效 {path}")
+        if self.single_file:
+            if Path(path).suffix.lower() != ".pdf":
+                raise ValueError(f"单文件报告的本地原文链接须指向 PDF：{path}")
+            if path not in self.pdfs:
+                self.pdfs[path] = {"id": f"history-pdf-{len(self.pdfs)+1}", "data": self.encoded_file(path)}
+            return "#" + self.pdfs[path]["id"]
         target = (self.source / path).resolve(strict=True)
         return h(quote(Path(os.path.relpath(target,self.dest.parent)).as_posix()))
 
@@ -44,8 +59,9 @@ class Report:
         mime = mimetypes.guess_type(path.name)[0]
         if mime not in {"image/png","image/jpeg","image/webp"}:
             raise ValueError(f"书影与插图须为 PNG、JPEG 或 WebP：{path}")
-        payload = base64.b64encode(path.read_bytes()).decode("ascii")
-        return f'<img alt="{h(info["alt"])}" src="data:{mime};base64,{payload}">'
+        payload = self.encoded_file(info["path"])
+        filename = f' data-file="{h(info["path"])}"' if self.single_file else ""
+        return f'<img{filename} alt="{h(info["alt"])}" src="data:{mime};base64,{payload}">'
 
     def cites(self, numbers):
         if any(type(n) is not int or n not in self.ids for n in numbers):
@@ -164,20 +180,60 @@ class Report:
                 continue
             parts.append((key,spec["label"],fn()))
         nav="".join(f'<a href="#{k}">{h(label)}</a>' for k,label,_ in parts)
-        css=(HERE/"paper.css").read_text(encoding="utf-8"); js=(HERE/"reader.js").read_text(encoding="utf-8")
+        css=(HERE/"style.css").read_text(encoding="utf-8"); js=(HERE/"reader.js").read_text(encoding="utf-8")
+        source_block = ""
+        if self.single_file:
+            package = json.dumps({"report": d, "pdfs": self.pdfs}, ensure_ascii=False).replace("<", "\\u003c")
+            source_block = f'<script type="application/json" id="history-source">{package}</script>'
         return f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(d["cover"]["title"])} · 文献发展史</title><style>{css}</style></head>
 <body><a class="skip" href="#B">跳至研究历程</a><header class="mast"><a class="brand" href="#A">科研文献发展史</a><span>{h(d["topic"])}</span></header>
 <nav class="contents" aria-label="报告章节">{nav}</nav><main>{"".join(html for _,_,html in parts)}</main>
-<footer><span>{h(d["date_note"])}</span><a href="#A">返回开头 ↑</a></footer><script>{js}</script></body></html>
+<footer><span>{h(d["date_note"])}</span><a href="#A">返回开头 ↑</a></footer>{source_block}<script>{js}</script></body></html>
 '''
 
 
-def render(source, dest):
+class PublishedReport(HTMLParser):
+    """Read the editable report and its files directly from a published HTML."""
+    def __init__(self):
+        super().__init__()
+        self.in_source = False
+        self.data = None
+        self.assets = {}
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "img" and "data-file" in attrs:
+            self.assets[attrs["data-file"]] = attrs["src"].split(";base64,", 1)[1]
+        if tag == "script":
+            self.in_source = attrs.get("id") == "history-source"
+
+    def handle_data(self, text):
+        if self.in_source:
+            package = json.loads(text)
+            self.data = package["report"]
+            self.assets.update((name, pdf["data"]) for name, pdf in package["pdfs"].items())
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.in_source = False
+
+
+def render(source, dest, single_file=False):
     source=Path(source).resolve(); dest=Path(dest).resolve()
     if source==dest or dest.suffix.lower() not in {".html",".htm"}: raise ValueError("输出应为独立 HTML 文件")
-    data=json.loads(source.read_text(encoding="utf-8-sig"))
-    output=Report(data,source.parent,dest).page()
+    content = source.read_text(encoding="utf-8-sig")
+    assets = None
+    if source.suffix.lower() in {".html", ".htm"}:
+        published = PublishedReport()
+        published.feed(content)
+        published.close()
+        if published.data is None:
+            raise ValueError("HTML 中缺少单文件模板的源数据")
+        data, assets, single_file = published.data, published.assets, True
+    else:
+        data = json.loads(content)
+    output=Report(data,source.parent,dest,single_file,assets).page()
     dest.parent.mkdir(exist_ok=True,parents=True)
     with NamedTemporaryFile(dir=dest.parent,suffix=".tmp",delete=False) as tmp:
         name=Path(tmp.name)
@@ -192,5 +248,6 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source",type=Path)
     parser.add_argument("dest",type=Path)
+    parser.add_argument("--single-file",action="store_true",help="将本地 PDF、图像和报告数据一起嵌入 HTML")
     args=parser.parse_args()
-    render(args.source,args.dest)
+    render(args.source,args.dest,args.single_file)

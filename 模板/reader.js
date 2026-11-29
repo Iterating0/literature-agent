@@ -1,5 +1,20 @@
 "use strict";
 
+const source = document.getElementById("history-source");
+if (source) {
+  for (const pdf of Object.values(JSON.parse(source.textContent).pdfs)) {
+    const decoded = atob(pdf.data);
+    const bytes = new Uint8Array(decoded.length);
+    for (let i = 0; i < bytes.length; i++) bytes[i] = decoded.charCodeAt(i);
+    const url = URL.createObjectURL(new Blob([bytes], {type: "application/pdf"}));
+    for (const link of document.querySelectorAll(`a[href="#${pdf.id}"]`)) {
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noopener";
+    }
+  }
+}
+
 const switches = [...document.querySelectorAll(".switch")];
 
 function select(box, id) {
