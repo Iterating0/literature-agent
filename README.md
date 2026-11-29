@@ -2,13 +2,12 @@
 
 用于梳理研究领域的发展历史、主要分支和关键论文之间的联系。
 
-- [AGENTS.md](history%20literature%20agent/AGENTS.md)：任务边界与交付要求。
-- [history.md](history%20literature%20agent/history.md)：检索、证据与内容规范。
-- [template.html](history%20literature%20agent/template.html)：离线 HTML 风格模板。
-
 ## 示例
 
-每个主题使用独立文件夹，以 `index.html` 为入口。下载后用浏览器打开，相关本地附件放在同一主题文件夹中。
+**《钽酸钾界面超导的发现与研究进展》** 从氧化物界面电子气的发现讲起，追踪不同晶面上的超导实验，以及栅压和极化如何改变转变温度。下载仓库后，用浏览器打开报告的 `index.html`。点击首屏的论文首页即可阅读随附的综述 PDF。[示例报告](示例/钽酸钾界面超导的发现与研究进展/index.html) · [综述原文](示例/钽酸钾界面超导的发现与研究进展/原文.pdf)
 
-- [Haldane 模型与拓扑能带](示例/history%20haldane/index.html)：文献发展史，附页面引用的三份讲义。
-- [谢老师组论文](示例/谢老师组论文/index.html)：按材料体系整理 8 篇论文的文献发展史，附原文和补充材料。
+## 生成报告
+
+History Agent 默认采用纸本模板。「报告导读」「研究历程」「原文与阅读路线」始终可见。其余专题由文章要回答的科学问题决定，初始收起。示例的内容和素材可直接用于重建报告。[模板与生成命令](示例/纸本模板/使用说明.md) · [示例输入](示例/钽酸钾界面超导的发现与研究进展/内容.json)
+
+关于选题、检索和证据的要求，见[任务与交付规范](history%20literature%20agent/AGENTS.md)和[文献发展历史探索规范](history%20literature%20agent/history.md)。

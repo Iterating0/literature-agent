@@ -1,0 +1,555 @@
+{
+  "topic": "钽酸钾界面超导",
+  "range": "2004–2026",
+  "date_note": "文献范围按原报告冻结至 2026 年 11 月 24 日",
+  "cover": {
+    "title": "钽酸钾界面超导的发现与研究进展",
+    "field": "凝聚态物理　/　氧化物界面",
+    "lead": "氧化物可以把电子限制在界面附近。换用钽酸钾（KTaO₃，简称 KTO），研究者发现，表面和界面都能出现超导。不同晶向上的观测，把问题从“能否出现超导”推进到“哪些条件决定超导”。",
+    "stamp": "2024 年 4 月 16 日 · 在线发表",
+    "byline": "杨正帅、谢燕武 · 《科学通报》69，1834–1845（2024）",
+    "image": {
+      "path": "首页.jpg",
+      "alt": "《科学通报》目标综述首页",
+      "caption": "《科学通报》· 第 1834 页",
+      "url": "原文.pdf"
+    },
+    "links": [
+      {
+        "label": "综述 PDF",
+        "url": "原文.pdf"
+      },
+      {
+        "label": "出版记录",
+        "url": "https://doi.org/10.1360/TB-2024-0174"
+      }
+    ],
+    "hook": {
+      "text": "2021 年，有研究在 KTO(111) 界面报告最高 2.2 K 的超导转变温度。同一研究中的 (001) 界面样品冷却到 25 mK 仍处于正常态。",
+      "refs": [
+        5
+      ]
+    }
+  },
+  "history": {
+    "label": "研究历程",
+    "title": "从发现超导，到追问它的起源",
+    "intro": "2011 年，离子液体栅控实验把问题带到 KTO 表面。2021 年，覆盖层界面上的晶向差异给出了新的比较对象。此后的栅控、能谱和多晶向测量逐步缩小了机制解释的范围。",
+    "focus": 2021,
+    "events": [
+      {
+        "year": 2004,
+        "short": "先找到界面电子气",
+        "text": "Ohtomo 和 Hwang 在 LaAlO₃/SrTiO₃（LAO/STO）界面报道高迁移率电子气。",
+        "refs": [
+          1
+        ]
+      },
+      {
+        "year": 2007,
+        "short": "界面电子气也能进入超导态",
+        "text": "Reyren 等在 LAO/STO 界面报道超导。这组氧化物界面实验提供了后来理解 KTO 的背景。",
+        "refs": [
+          2
+        ]
+      },
+      {
+        "year": 2011,
+        "short": "把载流子引入 KTO 表面",
+        "text": "Ueno 等用离子液体栅压向 KTO 表面注入载流子，观察到约 50 mK 的超导。",
+        "refs": [
+          3
+        ]
+      },
+      {
+        "year": 2021,
+        "short": "在 (110) 界面检验二维超导",
+        "text": "Zheng Chen 等在 LAO/KTO(110) 界面测得约 0.9 K 的超导转变温度。临界磁场各向异性和电流电压行为支持二维超导的判断。",
+        "refs": [
+          4
+        ]
+      },
+      {
+        "year": 2021,
+        "short": "(111) 与 (001) 的样品表现不同",
+        "text": "Changjiang Liu 等在 EuO 或 LAO 与 KTO(111) 形成的界面观察到超导，最高转变温度达 2.2 K。他们的 (001) 界面样品在 25 mK 仍处于正常态。",
+        "refs": [
+          5
+        ]
+      },
+      {
+        "year": 2021,
+        "short": "用背栅改变界面输运",
+        "text": "Zheng Chen 等用背栅调节 LAO/KTO(111)，使样品从超导态向绝缘态变化，并观察到低温电阻平台。作者用载流子空间分布及有效无序的变化解释结果。",
+        "refs": [
+          6
+        ]
+      },
+      {
+        "year": 2022,
+        "short": "从覆盖层界面回到表面",
+        "text": "Ren 等在离子液体调控的 KTO(111) 和 KTO(110) 表面观察到超导。作者讨论了静电和电化学过程共同作用的可能性。",
+        "refs": [
+          7
+        ]
+      },
+      {
+        "year": 2023,
+        "short": "把晶向和载流子限制放在一起考察",
+        "text": "Liu 等在 EuO/KTO 中考察载流子浓度、限制与晶向的关系，提出涉及横向光学声子和轨道间相互作用的配对模型。",
+        "refs": [
+          8
+        ]
+      },
+      {
+        "year": 2024,
+        "short": "直接比较三个晶向的电子结构",
+        "text": "Xiaoyang Chen 等以软 X 射线角分辨光电子能谱测量三个 LAO/KTO 晶向，比较了界面电子分布和光谱特征。",
+        "refs": [
+          9
+        ]
+      },
+      {
+        "year": 2025,
+        "short": "铁电性与二维超导出现在同一界面",
+        "text": "Zhang 等报告 LAO/KTO 界面铁电性与二维超导共存，栅控后转变温度增强。作者提出，极化可改变介电常数及载流子限制。该文于 2025 年在线发表，收入 2026 年卷。",
+        "refs": [
+          10
+        ]
+      },
+      {
+        "year": 2026,
+        "short": "把晶向比较扩展到十种",
+        "text": "Cao 等比较十种非晶 LAO/KTO 界面，报告超导转变温度与晶面夹角间的经验线性关系。它给微观模型提供了检验条件。",
+        "refs": [
+          11
+        ]
+      },
+      {
+        "year": 2026,
+        "short": "用铌掺杂调节铁电量子临界性",
+        "text": "Kim 等的接收稿摘要报告，铌掺杂 KTO 的界面超导转变温度达 2.9 K，栅控后达 3.0 K。作者认为结果支持软声子参与配对，机制仍待检验。此处依据 2026 年 10 月 13 日的接收记录。",
+        "refs": [
+          12
+        ]
+      }
+    ]
+  },
+  "compare": {
+    "label": "晶向对照",
+    "title": "25 mK 这个数，应该怎样读？",
+    "intro": "并读 2021 年的两篇界面实验。KTO 指钽酸钾，LAO 指 LaAlO₃。括号内的三个数字标记晶面取向。",
+    "focus": 3,
+    "items": [
+      {
+        "label": "(110)",
+        "title": "(110) · LAO/KTO",
+        "value": "约 0.9 K",
+        "meaning": "超导转变温度",
+        "text": "临界磁场各向异性和电流电压行为支持二维超导。",
+        "refs": [
+          4
+        ],
+        "image": {
+          "path": "plane-110.png",
+          "alt": "立方晶胞中标出的 (110) 晶面"
+        }
+      },
+      {
+        "label": "(111)",
+        "title": "(111) · EuO/KTO 或 LAO/KTO",
+        "value": "最高 2.2 K",
+        "meaning": "超导转变温度",
+        "text": "报道值为所研究界面中的最高值。",
+        "refs": [
+          5
+        ],
+        "image": {
+          "path": "plane-111.png",
+          "alt": "立方晶胞中标出的 (111) 晶面"
+        }
+      },
+      {
+        "label": "(001)",
+        "title": "(001) · Liu 等研究的界面样品",
+        "value": "25 mK",
+        "meaning": "最低测量温度",
+        "text": "降至该温度仍处于正常态。该结果适用于这批样品。",
+        "refs": [
+          5
+        ],
+        "image": {
+          "path": "plane-001.png",
+          "alt": "立方晶胞中标出的 (001) 晶面"
+        }
+      }
+    ],
+    "note": "比较晶向时须一并核对覆盖层、缺陷、载流子密度、电场、生长条件和测量条件。各论文使用的样品不同。"
+  },
+  "position": {
+    "label": "综述的位置",
+    "title": "站在 2024 年 4 月，能看到什么？",
+    "intro": "从后续观测倒查综述，看看当时已经提出了哪些问题。",
+    "stamp": "2024 年 4 月 16 日 · 目标综述在线发表",
+    "links": [
+      {
+        "label": "综述 PDF",
+        "url": "原文.pdf"
+      },
+      {
+        "label": "出版记录",
+        "url": "https://doi.org/10.1360/TB-2024-0174"
+      }
+    ],
+    "items": [
+      {
+        "question": "用能谱比较电子结构，并将晶向研究扩展到十种。",
+        "text": "综述已经梳理了不同覆盖层、界面组合和晶向。后续能谱工作直接比较电子结构，多晶向实验则给出转变温度随取向变化的经验关系。",
+        "refs": [
+          9,
+          11
+        ]
+      },
+      {
+        "question": "铁电性和量子临界性给晶格参与配对的解释增加约束。",
+        "text": "综述以 KTO 的量子顺电性质为背景，讨论电子气形成和配对机制。后来的铁电共存与铌掺杂实验，使晶格作用有了新的检验条件。",
+        "refs": [
+          10,
+          12
+        ]
+      },
+      {
+        "question": "后续工作报告栅控后的转变温度增强。",
+        "text": "综述汇总了超流密度与不同的栅控方法。后来关于铁电性与量子临界性的工作，又在各自的样品中报告了栅控后的转变温度增强。",
+        "refs": [
+          10,
+          12
+        ]
+      }
+    ],
+    "notes": [
+      "综述把部分界面数据标为研究组尚未正式发表。引用这些数据时须保留原状态。",
+      "文献 [9]–[12] 均发表于综述之后或在之后被接收。这里按共同问题并读。判断直接继承关系仍需核对各篇的引文和实验设计。"
+    ]
+  },
+  "evidence": {
+    "label": "证据与缺口",
+    "title": "实验看到了什么，机制还缺什么？",
+    "rows": [
+      {
+        "topic": "晶向",
+        "observation": "(110) 和 (111) 界面出现超导。一组 (001) 样品降至 25 mK 仍处于正常态。",
+        "limit": "十种晶向给出经验标度。跨样品比较还涉及覆盖层、缺陷、载流子密度和电场。",
+        "refs": [
+          4,
+          5,
+          11
+        ]
+      },
+      {
+        "topic": "限制与无序",
+        "observation": "在背栅调控实验中，研究者观察到低温电阻平台。另有研究在离子液体调控的两种 KTO 表面观察到超导。",
+        "limit": "背栅研究的作者提出，载流子空间分布和有效无序发生改变。表面研究的作者讨论了电化学过程。电子气的来源及界面限制仍需直接证据。",
+        "refs": [
+          6,
+          7
+        ]
+      },
+      {
+        "topic": "极化与配对",
+        "observation": "已报道铁电性与二维超导共存。铌掺杂工作报告接近铁电量子临界性时超导增强。",
+        "limit": "声子参与配对、极化改变介电常数和载流子限制，均属作者提出的解释。微观配对机制仍待检验。",
+        "refs": [
+          8,
+          10,
+          12
+        ]
+      }
+    ],
+    "methods": [
+      {
+        "label": "范围",
+        "text": "以目标综述为入口。从 2004 年的 LAO/STO 背景追至 2026 年 11 月 24 日，覆盖离子液体调控的 KTO 表面及多种氧化物/KTO 界面。"
+      },
+      {
+        "label": "选文",
+        "text": "优先纳入说明发现、调控和后续机制研究的代表性原始论文。结果受索引和访问范围限制。"
+      },
+      {
+        "label": "材料",
+        "text": "使用本地综述全文、可访问的原始论文全文或摘要、出版方记录和 PubMed 书目。Kim 等的记录仅采用接收稿摘要。"
+      },
+      {
+        "label": "检索词",
+        "text": "原报告检索了综述中文题名、相关论文题名、“KTaO3 interface superconductivity EuO LaAlO3 orientation”和“KTaO3 interface superconductivity 2025 2026 ferroelectric orientation”。"
+      }
+    ]
+  },
+  "library": {
+    "label": "原文与阅读路线",
+    "title": "从哪一篇开始读？",
+    "focus": 3,
+    "routes": [
+      {
+        "label": "先从综述入手",
+        "text": "熟悉样品类型与研究问题。",
+        "refs": [],
+        "links": [
+          {
+            "label": "综述 PDF",
+            "url": "原文.pdf"
+          }
+        ]
+      },
+      {
+        "label": "回到表面与界面的发现",
+        "text": "先读离子液体调控的表面，再比较两个晶向的界面。",
+        "refs": [
+          3,
+          4,
+          5
+        ],
+        "links": []
+      },
+      {
+        "label": "追踪调控与模型",
+        "text": "对照背栅、离子液体与声子相关模型。",
+        "refs": [
+          6,
+          7,
+          8
+        ],
+        "links": []
+      },
+      {
+        "label": "选择综述以后的线索",
+        "text": "按兴趣看能谱、铁电性、多晶向或量子临界性。",
+        "refs": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "links": []
+      }
+    ],
+    "papers": [
+      {
+        "id": 1,
+        "short": "氧化物界面形成电子气",
+        "title": "A high-mobility electron gas at the LaAlO₃/SrTiO₃ heterointerface",
+        "meta": "Akira Ohtomo、Harold Y. Hwang，2004，Nature",
+        "summary": "报道 LAO/STO 界面高迁移率电子气，是本路线的背景。",
+        "url": "https://doi.org/10.1038/nature02308",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Ohtomo 和 Hwang 在 LaAlO₃/SrTiO₃（LAO/STO）界面报道高迁移率电子气。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "这项实验提供氧化物界面电子气的背景。沿时间线读下一项时，注意研究对象仍是 LAO/STO。"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "short": "LAO/STO 界面出现超导",
+        "title": "Superconducting Interfaces Between Insulating Oxides",
+        "meta": "Nicolas Reyren 等，2007，Science",
+        "summary": "报道 LAO/STO 界面超导，建立可与 KTO 体系比较的氧化物界面样品。",
+        "url": "https://doi.org/10.1126/science.1146006",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Reyren 等在 LAO/STO 界面报道超导。这组氧化物界面实验提供了后来理解 KTO 的背景。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "把它和 2004 年的结果并读，可以区分两个实验问题：界面是否导电，以及界面是否出现超导。"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "short": "KTO 表面的超导发现",
+        "title": "Discovery of superconductivity in KTaO₃ by electrostatic carrier doping",
+        "meta": "Kazunori Ueno 等，2011，Nature Nanotechnology",
+        "summary": "通过离子液体电双层诱导 KTO 表面约 50 mK 的超导，为后来的 KTO 界面工作提供前史。",
+        "url": "https://doi.org/10.1038/nnano.2011.78",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Ueno 等用离子液体栅压向 KTO 表面注入载流子，观察到约 50 mK 的超导。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "这里的载流子位于离子液体栅控的 KTO 表面。比较后来有固体覆盖层的界面时，先区分样品结构。"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "short": "(110) 界面的二维超导",
+        "title": "Two-Dimensional Superconductivity at the LaAlO₃/KTaO₃(110) Heterointerface",
+        "meta": "Zheng Chen 等，2021，Physical Review Letters 126，026802",
+        "summary": "实验通过临界磁场各向异性和电流电压行为支持二维超导图像。",
+        "url": "https://doi.org/10.1103/PhysRevLett.126.026802",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Zheng Chen 等在 LAO/KTO(110) 界面测得约 0.9 K 的超导转变温度。临界磁场各向异性和电流电压行为支持二维超导的判断。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "约 0.9 K 属于这篇论文的 LAO/KTO(110) 样品。作者还用临界磁场和电流电压行为检验了超导的二维性。"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "short": "(111) 与 (001) 的对照",
+        "title": "Two-dimensional superconductivity and anisotropic transport at KTaO₃(111) interfaces",
+        "meta": "Changjiang Liu 等，2021，Science 371，716–721",
+        "summary": "报道 EuO/KTO 和 LAO/KTO 的 (111) 界面超导，并比较 (001) 样品。",
+        "url": "https://doi.org/10.1126/science.aba5511",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Changjiang Liu 等在 EuO 或 LAO 与 KTO(111) 形成的界面观察到超导，最高转变温度达 2.2 K。他们的 (001) 界面样品在 25 mK 仍处于正常态。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "记录中有两种温度。2.2 K 是所研究 (111) 界面的最高转变温度；25 mK 是 (001) 样品仍处于正常态时的测量下限。"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "short": "背栅改变低温输运",
+        "title": "Electric field control of superconductivity at the LaAlO₃/KTaO₃(111) interface",
+        "meta": "Zheng Chen 等，2021，Science 372，721–724",
+        "summary": "用背栅控制界面超导和低温输运，是目标综述中电场调控的主要实例。",
+        "url": "https://doi.org/10.1126/science.abb3848",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Zheng Chen 等用背栅调节 LAO/KTO(111)，使样品从超导态向绝缘态变化，并观察到低温电阻平台。作者用载流子空间分布及有效无序的变化解释结果。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "可把低温电阻平台和作者提出的无序解释分开读。前者是输运观测，后者涉及载流子的空间分布。"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "short": "离子液体调控两种表面",
+        "title": "Two-dimensional superconductivity at the surfaces of KTaO₃ gated with ionic liquid",
+        "meta": "Tianshuang Ren 等，2022，Science Advances 8，eabn4273",
+        "summary": "离子液体调控使 (111) 和 (110) 表面出现超导。论文讨论了静电和电化学过程的可能共同作用。",
+        "url": "https://doi.org/10.1126/sciadv.abn4273",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Ren 等在离子液体调控的 KTO(111) 和 KTO(110) 表面观察到超导。作者讨论了静电和电化学过程共同作用的可能性。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "离子液体同时引出两类问题：电场如何引入载流子，以及电化学过程是否参与。比较 (111) 和 (110) 表面时须保留这项限制。"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "short": "晶向、限制与声子模型",
+        "title": "Tunable superconductivity and its origin at KTaO₃ interfaces",
+        "meta": "Changjiang Liu 等，2023，Nature Communications 14，951",
+        "summary": "比较不同晶向和载流子浓度，并提出涉及横向光学声子与轨道间相互作用的模型。",
+        "url": "https://doi.org/10.1038/s41467-023-36309-2",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Liu 等在 EuO/KTO 中考察载流子浓度、限制与晶向的关系，提出涉及横向光学声子和轨道间相互作用的配对模型。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "先核对论文比较了哪些载流子浓度和晶向，再看模型如何引入横向光学声子及轨道间相互作用。"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "short": "三个晶向的电子结构",
+        "title": "Orientation-dependent electronic structure in interfacial superconductors LaAlO₃/KTaO₃",
+        "meta": "Xiaoyang Chen 等，2024，Nature Communications 15，7704",
+        "summary": "用光电子能谱测量晶向相关的界面电子结构，拓展综述出版后的实验视角。",
+        "url": "https://doi.org/10.1038/s41467-024-51969-4",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Xiaoyang Chen 等以软 X 射线角分辨光电子能谱测量三个 LAO/KTO 晶向，比较了界面电子分布和光谱特征。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "能谱补充了输运难以直接给出的界面电子结构信息。微观配对机制仍需与其他测量合并检验。"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "short": "铁电性与二维超导共存",
+        "title": "Enhanced superconductivity and coexisting ferroelectricity at oxide interfaces",
+        "meta": "Meng Zhang 等，2025 年在线发表，Nature Communications 17，219（2026）",
+        "summary": "报告 LAO/KTO 界面铁电性与超导共存以及超导增强。作者提出极化改变介电常数和载流子限制的解释。",
+        "url": "https://doi.org/10.1038/s41467-025-66903-5",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Zhang 等报告 LAO/KTO 界面铁电性与二维超导共存，栅控后转变温度增强。作者提出，极化可改变介电常数及载流子限制。该文于 2025 年在线发表，收入 2026 年卷。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "注意资料中的两个年份。2025 是在线发表年，2026 是期刊卷年。共存与温度增强是实验结果，极化改变限制是作者的解释。"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "short": "十种晶向的经验标度",
+        "title": "Observation of Linear Scaling of Superconductivity with Crystal Orientation at a-LaAlO₃/KTaO₃ Interfaces",
+        "meta": "Xueshan Cao 等，2026，Physical Review Letters 136，256002",
+        "summary": "比较十种晶向，为晶向依赖提供经验标度和微观模型的检验条件。",
+        "url": "https://doi.org/10.1103/bbn3-bzs3",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Cao 等比较十种非晶 LAO/KTO 界面，报告超导转变温度与晶面夹角间的经验线性关系。它给微观模型提供了检验条件。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "这条经验关系来自同一研究比较的十种晶向。它给理论提供了需要解释的规律，拟合关系本身不能唯一确定配对机制。"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "short": "量子临界性与超导",
+        "title": "Enhanced superconductivity at quantum-critical KTaO₃ interfaces",
+        "meta": "Jieun Kim 等，Physical Review Letters，2026 年 10 月 13 日接收",
+        "summary": "研究铌掺杂 KTO 中的铁电量子临界性与界面超导。这里依据出版方的已接收论文摘要。",
+        "url": "https://doi.org/10.1103/jkkp-z93h",
+        "notes": [
+          {
+            "label": "研究记录",
+            "text": "Kim 等的接收稿摘要报告，铌掺杂 KTO 的界面超导转变温度达 2.9 K，栅控后达 3.0 K。作者认为结果支持软声子参与配对，机制仍待检验。此处依据 2026 年 10 月 13 日的接收记录。"
+          },
+          {
+            "label": "阅读时留意",
+            "text": "2.9 K 和栅控后的 3.0 K 来自接收稿摘要。引用时应同时保留铌掺杂条件和资料版本。"
+          }
+        ]
+      }
+    ]
+  }
+}

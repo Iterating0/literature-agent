@@ -6,8 +6,8 @@
 /history literature agent/*
 !/history literature agent/AGENTS.md
 !/history literature agent/history.md
-!/history literature agent/template.html
 !/示例/
+/示例/history haldane/
 
 # Exclude local metadata, credentials, and temporary files.
 **/.git/
